@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Documents and result tables stay out of the repository
+*.pdf
+*.docx
+*.tex
+*.csv

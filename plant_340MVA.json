@@ -1,0 +1,220 @@
+{
+  "name": "340 MVA plant",
+  "system": {
+    "sbase": 100,
+    "vbase": 230
+  },
+  "plant": {
+    "n": 85,
+    "su": 4,
+    "imax": 1.2,
+    "zeq_mode": "components",
+    "rclc": 0.0032,
+    "xclc": 0.0026,
+    "xt1": 0.05,
+    "xt2": 0.1,
+    "st2": 600,
+    "req1": 0.0032,
+    "xeq1": 0.034,
+    "req0": 0,
+    "xeq0": 0.0167
+  },
+  "line": {
+    "r1": 0.007,
+    "x1": 0.07,
+    "r2": 0.007,
+    "x2": 0.07,
+    "r0": 0.0105,
+    "x0": 0.1575
+  },
+  "grids": [
+    {
+      "name": "Grid 1",
+      "vth": 0.999,
+      "r1": 0.0538,
+      "x1": 0.0959,
+      "r2": 0.0503,
+      "x2": 0.0956,
+      "r0": 0.1396,
+      "x0": 0.1632
+    }
+  ],
+  "operating_points": [
+    {
+      "name": "Dispatch 1",
+      "p": 0.8167,
+      "q": 0,
+      "vpre_mode": "enter",
+      "vpre": 1.01,
+      "iq_offset": 0.2
+    }
+  ],
+  "control": {
+    "k_ratio": 1,
+    "angle_neg": 90,
+    "kgc_min": 1,
+    "kgc_max": 6,
+    "kset_min": 0,
+    "kset_max": null
+  },
+  "settings": {
+    "eps_l": 0.05,
+    "eps_u": 0.05,
+    "slack_min": 0.1,
+    "k_step": 0.05,
+    "k_search_max": 6,
+    "angle_step": 0.5
+  },
+  "faults": [
+    {
+      "type": "ABCG",
+      "m": 0.1,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "ABCG",
+      "m": 0.5,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "ABCG",
+      "m": 0.9,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "ABCG",
+      "m": 0.1,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "ABCG",
+      "m": 0.5,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "ABCG",
+      "m": 0.9,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.1,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.5,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.9,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.1,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.5,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "AG",
+      "m": 0.9,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.1,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.5,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.9,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.1,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.5,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BC",
+      "m": 0.9,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.1,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.5,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.9,
+      "rf": 5,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.1,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.5,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.9,
+      "rf": 20,
+      "on": true
+    },
+    {
+      "type": "BCG",
+      "m": 0.99,
+      "rf": 5,
+      "on": true
+    }
+  ]
+}
